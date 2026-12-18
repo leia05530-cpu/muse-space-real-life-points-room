@@ -1,0 +1,24 @@
+{
+  "spec": "1",
+  "name": "现实联动积分房间",
+  "version": "1.0.0",
+  "category": "游戏娱乐",
+  "tags": [
+    "家务积分",
+    "待办",
+    "好感养成"
+  ],
+  "summary": "打扫攒积分点亮星星，待办喂零食涨好感",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "description": "现实联动房间：打扫积分星星、待办喂零食、吃药提醒、好感养成。",
+  "entry": "client/dist/index.html",
+  "name": "现实联动积分房间",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "real-life-points-room"
+}
